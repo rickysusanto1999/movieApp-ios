@@ -6,22 +6,39 @@
 	objectVersion = 90;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B01B5DE930D0F7C400DCAC15 /* MoviesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5DE730D0F7C400DCAC15 /* MoviesScreen.swift */; };
+		B01B5DEA30D0F7C400DCAC15 /* MyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5DE830D0F7C400DCAC15 /* MyApp.swift */; };
+		B01B5DEB30D0F7C400DCAC15 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B01B5DE630D0F7C400DCAC15 /* Assets.xcassets */; };
+		B01B5DEF30D11B0400DCAC15 /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5DEE30D11B0400DCAC15 /* Constant.swift */; };
+		B01B5DF130D11BCC00DCAC15 /* MoviesInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5DF030D11BCC00DCAC15 /* MoviesInteractor.swift */; };
+		B01B5DF530D11DD200DCAC15 /* Movies.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5DF430D11DD200DCAC15 /* Movies.swift */; };
+		B01B5DF830D11F1300DCAC15 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = B01B5DF730D11F1300DCAC15 /* SwiftyJSON */; };
+		B01B5DFC30D1204C00DCAC15 /* Genres.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5DFB30D1204C00DCAC15 /* Genres.swift */; };
+		B01B5DFF30D1446800DCAC15 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = B01B5DFE30D1446800DCAC15 /* Alamofire */; };
+		B01B5E0330D1449500DCAC15 /* MoviesProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5E0230D1449500DCAC15 /* MoviesProtocol.swift */; };
+		B0B1B86C30D22FFF00FDA6F0 /* MoviesPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B1B86B30D22FFF00FDA6F0 /* MoviesPresenter.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* movieApp-ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "movieApp-ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B01B5DE630D0F7C400DCAC15 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B01B5DE730D0F7C400DCAC15 /* MoviesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesScreen.swift; sourceTree = "<group>"; };
+		B01B5DE830D0F7C400DCAC15 /* MyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyApp.swift; sourceTree = "<group>"; };
+		B01B5DEE30D11B0400DCAC15 /* Constant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
+		B01B5DF030D11BCC00DCAC15 /* MoviesInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesInteractor.swift; sourceTree = "<group>"; };
+		B01B5DF430D11DD200DCAC15 /* Movies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movies.swift; sourceTree = "<group>"; };
+		B01B5DFB30D1204C00DCAC15 /* Genres.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Genres.swift; sourceTree = "<group>"; };
+		B01B5E0230D1449500DCAC15 /* MoviesProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesProtocol.swift; sourceTree = "<group>"; };
+		B0B1B86B30D22FFF00FDA6F0 /* MoviesPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesPresenter.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		000000000000000000000010 /* movieApp-ios */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "movieApp-ios";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		000000000000000130000000 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				B01B5DF830D11F1300DCAC15 /* SwiftyJSON in Frameworks */,
+				B01B5DFF30D1446800DCAC15 /* Alamofire in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -30,7 +47,7 @@
 		000000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
-				000000000000000000000010 /* movieApp-ios */,
+				B01B5DEC30D114FB00DCAC15 /* movieApp-ios */,
 				000000000000000000000020 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +58,54 @@
 				000000000000000000000120 /* movieApp-ios.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B01B5DEC30D114FB00DCAC15 /* movieApp-ios */ = {
+			isa = PBXGroup;
+			children = (
+				B01B5E0630D14CDC00DCAC15 /* Common */,
+				B01B5E0430D144EE00DCAC15 /* Modules */,
+				B01B5DF230D11D3E00DCAC15 /* Model */,
+				B01B5DE630D0F7C400DCAC15 /* Assets.xcassets */,
+				B01B5DE830D0F7C400DCAC15 /* MyApp.swift */,
+			);
+			path = "movieApp-ios";
+			sourceTree = "<group>";
+		};
+		B01B5DF230D11D3E00DCAC15 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				B01B5DF430D11DD200DCAC15 /* Movies.swift */,
+				B01B5DFB30D1204C00DCAC15 /* Genres.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B01B5E0430D144EE00DCAC15 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				B01B5E0530D1452600DCAC15 /* Movies */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		B01B5E0530D1452600DCAC15 /* Movies */ = {
+			isa = PBXGroup;
+			children = (
+				B01B5DF030D11BCC00DCAC15 /* MoviesInteractor.swift */,
+				B01B5E0230D1449500DCAC15 /* MoviesProtocol.swift */,
+				B01B5DE730D0F7C400DCAC15 /* MoviesScreen.swift */,
+				B0B1B86B30D22FFF00FDA6F0 /* MoviesPresenter.swift */,
+			);
+			path = Movies;
+			sourceTree = "<group>";
+		};
+		B01B5E0630D14CDC00DCAC15 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				B01B5DEE30D11B0400DCAC15 /* Constant.swift */,
+			);
+			path = Common;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -56,10 +121,11 @@
 			);
 			buildRules = (
 			);
-			fileSystemSynchronizedGroups = (
-				000000000000000000000010 /* movieApp-ios */,
-			);
 			name = "movieApp-ios";
+			packageProductDependencies = (
+				B01B5DF730D11F1300DCAC15 /* SwiftyJSON */,
+				B01B5DFE30D1446800DCAC15 /* Alamofire */,
+			);
 			productName = MyApp;
 			productReference = 000000000000000000000120 /* movieApp-ios.app */;
 			productType = "com.apple.product-type.application";
@@ -88,6 +154,10 @@
 			);
 			mainGroup = 000000000000000000000001;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B01B5DF630D11F1300DCAC15 /* XCRemoteSwiftPackageReference "SwiftyJSON" */,
+				B01B5DFD30D1446800DCAC15 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			preferredProjectObjectVersion = 90;
 			productRefGroup = 000000000000000000000020 /* Products */;
 			projectDirPath = "";
@@ -102,6 +172,7 @@
 		000000000000000140000000 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				B01B5DEB30D0F7C400DCAC15 /* Assets.xcassets in Resources */,
 			);
 		};
 /* End PBXResourcesBuildPhase section */
@@ -110,6 +181,14 @@
 		000000000000000120000000 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
+				B01B5DF530D11DD200DCAC15 /* Movies.swift in Sources */,
+				B01B5DFC30D1204C00DCAC15 /* Genres.swift in Sources */,
+				B0B1B86C30D22FFF00FDA6F0 /* MoviesPresenter.swift in Sources */,
+				B01B5DE930D0F7C400DCAC15 /* MoviesScreen.swift in Sources */,
+				B01B5E0330D1449500DCAC15 /* MoviesProtocol.swift in Sources */,
+				B01B5DEA30D0F7C400DCAC15 /* MyApp.swift in Sources */,
+				B01B5DEF30D11B0400DCAC15 /* Constant.swift in Sources */,
+				B01B5DF130D11BCC00DCAC15 /* MoviesInteractor.swift in Sources */,
 			);
 		};
 /* End PBXSourcesBuildPhase section */
@@ -267,8 +346,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -282,6 +363,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Debug;
 		};
@@ -305,8 +387,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -320,6 +404,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Release;
 		};
@@ -343,6 +428,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B01B5DF630D11F1300DCAC15 /* XCRemoteSwiftPackageReference "SwiftyJSON" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyJSON/SwiftyJSON.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.2;
+			};
+		};
+		B01B5DFD30D1446800DCAC15 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B01B5DF730D11F1300DCAC15 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B01B5DF630D11F1300DCAC15 /* XCRemoteSwiftPackageReference "SwiftyJSON" */;
+			productName = SwiftyJSON;
+		};
+		B01B5DFE30D1446800DCAC15 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B01B5DFD30D1446800DCAC15 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 000000000000000000000000 /* Project object */;
 }
