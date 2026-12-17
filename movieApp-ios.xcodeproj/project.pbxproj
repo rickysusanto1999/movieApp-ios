@@ -17,6 +17,12 @@
 		B01B5DFC30D1204C00DCAC15 /* Genres.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5DFB30D1204C00DCAC15 /* Genres.swift */; };
 		B01B5DFF30D1446800DCAC15 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = B01B5DFE30D1446800DCAC15 /* Alamofire */; };
 		B01B5E0330D1449500DCAC15 /* MoviesProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01B5E0230D1449500DCAC15 /* MoviesProtocol.swift */; };
+		B089611930D377F500F2E524 /* MoviesDetailPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611730D377F500F2E524 /* MoviesDetailPresenter.swift */; };
+		B089611A30D377F500F2E524 /* MoviesDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611630D377F500F2E524 /* MoviesDetailScreen.swift */; };
+		B089611B30D377F500F2E524 /* MoviesDetailProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611530D377F500F2E524 /* MoviesDetailProtocol.swift */; };
+		B089611C30D377F500F2E524 /* MoviesDetailInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611430D377F500F2E524 /* MoviesDetailInteractor.swift */; };
+		B089611E30D37E1300F2E524 /* MoviesRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611D30D37E1300F2E524 /* MoviesRouter.swift */; };
+		B089612030D38DA500F2E524 /* MoviesDetailRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611F30D38DA500F2E524 /* MoviesDetailRouter.swift */; };
 		B0B1B86C30D22FFF00FDA6F0 /* MoviesPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B1B86B30D22FFF00FDA6F0 /* MoviesPresenter.swift */; };
 /* End PBXBuildFile section */
 
@@ -30,6 +36,12 @@
 		B01B5DF430D11DD200DCAC15 /* Movies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movies.swift; sourceTree = "<group>"; };
 		B01B5DFB30D1204C00DCAC15 /* Genres.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Genres.swift; sourceTree = "<group>"; };
 		B01B5E0230D1449500DCAC15 /* MoviesProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesProtocol.swift; sourceTree = "<group>"; };
+		B089611430D377F500F2E524 /* MoviesDetailInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesDetailInteractor.swift; sourceTree = "<group>"; };
+		B089611530D377F500F2E524 /* MoviesDetailProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesDetailProtocol.swift; sourceTree = "<group>"; };
+		B089611630D377F500F2E524 /* MoviesDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesDetailScreen.swift; sourceTree = "<group>"; };
+		B089611730D377F500F2E524 /* MoviesDetailPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesDetailPresenter.swift; sourceTree = "<group>"; };
+		B089611D30D37E1300F2E524 /* MoviesRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesRouter.swift; sourceTree = "<group>"; };
+		B089611F30D38DA500F2E524 /* MoviesDetailRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesDetailRouter.swift; sourceTree = "<group>"; };
 		B0B1B86B30D22FFF00FDA6F0 /* MoviesPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesPresenter.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -84,6 +96,7 @@
 		B01B5E0430D144EE00DCAC15 /* Modules */ = {
 			isa = PBXGroup;
 			children = (
+				B089611830D377F500F2E524 /* MoviesDetail */,
 				B01B5E0530D1452600DCAC15 /* Movies */,
 			);
 			path = Modules;
@@ -96,6 +109,7 @@
 				B01B5E0230D1449500DCAC15 /* MoviesProtocol.swift */,
 				B01B5DE730D0F7C400DCAC15 /* MoviesScreen.swift */,
 				B0B1B86B30D22FFF00FDA6F0 /* MoviesPresenter.swift */,
+				B089611D30D37E1300F2E524 /* MoviesRouter.swift */,
 			);
 			path = Movies;
 			sourceTree = "<group>";
@@ -106,6 +120,18 @@
 				B01B5DEE30D11B0400DCAC15 /* Constant.swift */,
 			);
 			path = Common;
+			sourceTree = "<group>";
+		};
+		B089611830D377F500F2E524 /* MoviesDetail */ = {
+			isa = PBXGroup;
+			children = (
+				B089611430D377F500F2E524 /* MoviesDetailInteractor.swift */,
+				B089611530D377F500F2E524 /* MoviesDetailProtocol.swift */,
+				B089611630D377F500F2E524 /* MoviesDetailScreen.swift */,
+				B089611730D377F500F2E524 /* MoviesDetailPresenter.swift */,
+				B089611F30D38DA500F2E524 /* MoviesDetailRouter.swift */,
+			);
+			path = MoviesDetail;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -181,13 +207,19 @@
 		000000000000000120000000 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
+				B089612030D38DA500F2E524 /* MoviesDetailRouter.swift in Sources */,
 				B01B5DF530D11DD200DCAC15 /* Movies.swift in Sources */,
 				B01B5DFC30D1204C00DCAC15 /* Genres.swift in Sources */,
+				B089611930D377F500F2E524 /* MoviesDetailPresenter.swift in Sources */,
 				B0B1B86C30D22FFF00FDA6F0 /* MoviesPresenter.swift in Sources */,
 				B01B5DE930D0F7C400DCAC15 /* MoviesScreen.swift in Sources */,
 				B01B5E0330D1449500DCAC15 /* MoviesProtocol.swift in Sources */,
+				B089611A30D377F500F2E524 /* MoviesDetailScreen.swift in Sources */,
+				B089611C30D377F500F2E524 /* MoviesDetailInteractor.swift in Sources */,
+				B089611E30D37E1300F2E524 /* MoviesRouter.swift in Sources */,
 				B01B5DEA30D0F7C400DCAC15 /* MyApp.swift in Sources */,
 				B01B5DEF30D11B0400DCAC15 /* Constant.swift in Sources */,
+				B089611B30D377F500F2E524 /* MoviesDetailProtocol.swift in Sources */,
 				B01B5DF130D11BCC00DCAC15 /* MoviesInteractor.swift in Sources */,
 			);
 		};

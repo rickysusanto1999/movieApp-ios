@@ -2,7 +2,12 @@ import Foundation
 import SwiftyJSON
 
 protocol VTPMoviesProtocol: AnyObject {
+    var view: PTVMoviesProtocol? {get set}
+    var interactor: PTIMoviesProtocol? {get set}
+    var router: PTRMoviesProtocol? {get set}
+    
     func getListMovies(page: Int)
+    func goToDetailMovie(movieId: Int)
 }
 
 protocol PTIMoviesProtocol: AnyObject {
@@ -17,4 +22,8 @@ protocol ITPMoviesProtocol: AnyObject {
 protocol PTVMoviesProtocol {
     func onSuccessGetListMovies(data: Movies)
     func onFailedGetListMovies(data: JSON)
+}
+
+protocol PTRMoviesProtocol: AnyObject {
+    func pushToDetailMovie(movieId: Int)
 }

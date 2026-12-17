@@ -4,15 +4,14 @@ import SwiftyJSON
 class MoviesPresenter: VTPMoviesProtocol {
     var view: PTVMoviesProtocol?
     var interactor: PTIMoviesProtocol?
-    
-    init() {
-        let interactor = MoviesInteractor()
-        self.interactor = interactor
-        interactor.presenter = self
-    }
+    var router: PTRMoviesProtocol?
     
     func getListMovies(page: Int) {
         interactor?.getListMovies(page: page)
+    }
+    
+    func goToDetailMovie(movieId: Int) {
+        router?.pushToDetailMovie(movieId: movieId)
     }
 }
 
