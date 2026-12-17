@@ -25,8 +25,8 @@ class MoviesDetailInteractor: PTIMoviesDetailProtocol {
             switch response.result {
             case .success(let data):
                 let json = JSON(data)
-                let movieData = MoviesDetail(json)
-                self.presenter?.successGetDetailMovie(data: movieData)
+                let movieDetailData = MoviesDetail(json)
+                self.presenter?.successGetDetailMovie(data: movieDetailData)
             case .failure(let error):
                 if let message = response.data {
                     let errorData = JSON(message)

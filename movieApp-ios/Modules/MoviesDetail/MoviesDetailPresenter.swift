@@ -13,10 +13,10 @@ class MoviesDetailPresenter: VTPMoviesDetailProtocol {
 
 extension MoviesDetailPresenter: ITPMoviesDetailProtocol {
     func successGetDetailMovie(data: MoviesDetail) {
-//        view?.onSuccessGetListMovies(data: data)
+        view?.onSuccessGetDetailMovie(data: data)
     }
     
     func failedGetDetailMovie(data: JSON) {
-//        view?.onFailedGetListMovies(data: data)
+        view?.onFailedGetDetailMovie(data: data)
     }
 }

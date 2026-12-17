@@ -33,7 +33,7 @@ struct Movies {
 
 struct MoviesDetail {
     var adult: Bool = false
-    var backdrop_path: String = ""
+    var backdropPath: String = ""
     var listGenreId: [Int] = [Int]()
     var id: Int = 0
     var originalLanguage: String = ""
@@ -47,11 +47,26 @@ struct MoviesDetail {
     var voteAverage: Double = 0.0
     var voteCount: Int = 0
     
+    // Detail Movie
+    var collection: MovieCollections = MovieCollections()
+    var budget: Int = 0
+    var listGenre: [GenresDetail] = [GenresDetail]()
+    var homePage: String = ""
+    var imdbId: String = ""
+    var listOriginCountry: [String] = [String]()
+    var listProductionCompany: [Companies] = [Companies]()
+    var listProductionCountry: [Countries] = [Countries]()
+    var revenue: Int = 0
+    var runtime: Int = 0
+    var listSpokenLanguage: [Languages] = [Languages]()
+    var status: String = ""
+    var tagline: String = ""
+    
     init() {}
     
     init(
         adult: Bool,
-        backdrop_path: String,
+        backdropPath: String,
         id: Int,
         originalLanguage: String,
         originalTitle: String,
@@ -62,10 +77,15 @@ struct MoviesDetail {
         title: String,
         video: Bool,
         voteAverage: Double,
-        voteCount: Int
+        voteCount: Int,
+        budget: Int,
+        revenue: Int,
+        runtime: Int,
+        status: String,
+        tagline: String
     ) {
         self.adult = adult
-        self.backdrop_path = backdrop_path
+        self.backdropPath = backdropPath
         self.id = id
         self.originalLanguage = originalLanguage
         self.originalTitle = originalTitle
@@ -77,14 +97,19 @@ struct MoviesDetail {
         self.video = video
         self.voteAverage = voteAverage
         self.voteCount = voteCount
+        self.budget = budget
+        self.revenue = revenue
+        self.runtime = runtime
+        self.status = status
+        self.tagline = tagline
     }
     
     init(_ json: JSON) {
         if let _adult = json["adult"].bool {
             adult = _adult
         }
-        if let _backdrop_path = json["backdrop_path"].string {
-            backdrop_path = _backdrop_path
+        if let _backdropPath = json["backdrop_path"].string {
+            backdropPath = _backdropPath
         }
         for list in json["genre_ids"].arrayValue {
             listGenreId.append(list.intValue)
@@ -121,6 +146,40 @@ struct MoviesDetail {
         }
         if let _voteCount = json["vote_count"].int {
             voteCount = _voteCount
+        }
+        if json["belongs_to_collection"].type != .null {
+            let _collection = json["belongs_to_collection"]
+            collection = MovieCollections(_collection)
+        }
+        if let _budget = json["budget"].int {
+            budget = _budget
+        }
+        for list in json["genres"].arrayValue {
+            listGenre.append(GenresDetail(list))
+        }
+        for list in json["origin_country"].arrayValue {
+            listOriginCountry.append(list.stringValue)
+        }
+        for list in json["production_companies"].arrayValue {
+            listProductionCompany.append(Companies(list))
+        }
+        for list in json["production_countries"].arrayValue {
+            listProductionCountry.append(Countries(list))
+        }
+        if let _revenue = json["revenue"].int {
+            revenue = _revenue
+        }
+        if let _runtime = json["runtime"].int {
+            runtime = _runtime
+        }
+        for list in json["spoken_languages"].arrayValue {
+            listSpokenLanguage.append(Languages(list))
+        }
+        if let _status = json["status"].string {
+            status = _status
+        }
+        if let _tagline = json["tagline"].string {
+            tagline = _tagline
         }
     }
 }

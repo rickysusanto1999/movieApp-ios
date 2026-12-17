@@ -23,6 +23,10 @@
 		B089611C30D377F500F2E524 /* MoviesDetailInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611430D377F500F2E524 /* MoviesDetailInteractor.swift */; };
 		B089611E30D37E1300F2E524 /* MoviesRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611D30D37E1300F2E524 /* MoviesRouter.swift */; };
 		B089612030D38DA500F2E524 /* MoviesDetailRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089611F30D38DA500F2E524 /* MoviesDetailRouter.swift */; };
+		B089612230D3BA0D00F2E524 /* MovieCollections.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089612130D3BA0D00F2E524 /* MovieCollections.swift */; };
+		B089612430D3C3B600F2E524 /* Countries.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089612330D3C3B600F2E524 /* Countries.swift */; };
+		B089612630D3C8B400F2E524 /* Companies.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089612530D3C8B400F2E524 /* Companies.swift */; };
+		B089612830D3D3E000F2E524 /* Languages.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089612730D3D3E000F2E524 /* Languages.swift */; };
 		B0B1B86C30D22FFF00FDA6F0 /* MoviesPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B1B86B30D22FFF00FDA6F0 /* MoviesPresenter.swift */; };
 /* End PBXBuildFile section */
 
@@ -42,6 +46,10 @@
 		B089611730D377F500F2E524 /* MoviesDetailPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesDetailPresenter.swift; sourceTree = "<group>"; };
 		B089611D30D37E1300F2E524 /* MoviesRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesRouter.swift; sourceTree = "<group>"; };
 		B089611F30D38DA500F2E524 /* MoviesDetailRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesDetailRouter.swift; sourceTree = "<group>"; };
+		B089612130D3BA0D00F2E524 /* MovieCollections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieCollections.swift; sourceTree = "<group>"; };
+		B089612330D3C3B600F2E524 /* Countries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Countries.swift; sourceTree = "<group>"; };
+		B089612530D3C8B400F2E524 /* Companies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Companies.swift; sourceTree = "<group>"; };
+		B089612730D3D3E000F2E524 /* Languages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Languages.swift; sourceTree = "<group>"; };
 		B0B1B86B30D22FFF00FDA6F0 /* MoviesPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesPresenter.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -89,6 +97,10 @@
 			children = (
 				B01B5DF430D11DD200DCAC15 /* Movies.swift */,
 				B01B5DFB30D1204C00DCAC15 /* Genres.swift */,
+				B089612130D3BA0D00F2E524 /* MovieCollections.swift */,
+				B089612330D3C3B600F2E524 /* Countries.swift */,
+				B089612530D3C8B400F2E524 /* Companies.swift */,
+				B089612730D3D3E000F2E524 /* Languages.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -212,15 +224,19 @@
 				B01B5DFC30D1204C00DCAC15 /* Genres.swift in Sources */,
 				B089611930D377F500F2E524 /* MoviesDetailPresenter.swift in Sources */,
 				B0B1B86C30D22FFF00FDA6F0 /* MoviesPresenter.swift in Sources */,
+				B089612630D3C8B400F2E524 /* Companies.swift in Sources */,
 				B01B5DE930D0F7C400DCAC15 /* MoviesScreen.swift in Sources */,
 				B01B5E0330D1449500DCAC15 /* MoviesProtocol.swift in Sources */,
 				B089611A30D377F500F2E524 /* MoviesDetailScreen.swift in Sources */,
+				B089612230D3BA0D00F2E524 /* MovieCollections.swift in Sources */,
 				B089611C30D377F500F2E524 /* MoviesDetailInteractor.swift in Sources */,
 				B089611E30D37E1300F2E524 /* MoviesRouter.swift in Sources */,
 				B01B5DEA30D0F7C400DCAC15 /* MyApp.swift in Sources */,
+				B089612430D3C3B600F2E524 /* Countries.swift in Sources */,
 				B01B5DEF30D11B0400DCAC15 /* Constant.swift in Sources */,
 				B089611B30D377F500F2E524 /* MoviesDetailProtocol.swift in Sources */,
 				B01B5DF130D11BCC00DCAC15 /* MoviesInteractor.swift in Sources */,
+				B089612830D3D3E000F2E524 /* Languages.swift in Sources */,
 			);
 		};
 /* End PBXSourcesBuildPhase section */
