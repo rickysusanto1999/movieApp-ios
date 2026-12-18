@@ -31,7 +31,7 @@ struct MoviesScreen: View {
                         Text(errorMessage)
                     }
                 }
-                HStack(spacing: 15) {
+                HStack {
                     Button {
                         if (currentPage > 1) {
                             currentPage -= 1
@@ -76,7 +76,7 @@ struct MoviesScreen: View {
         .onAppear {
             initData()
             presenter.getListMovies(page: currentPage)
-        }.padding()
+        }
     }
     
     func initData() {
@@ -118,9 +118,10 @@ struct MoviesScreen: View {
                                 .frame(height: 40, alignment: .top)
                         }
                         .frame(maxWidth: .infinity)
+                        .padding(.horizontal)
                     }
                 }
-            }
+            }.padding(.horizontal)
         }
     }
     
